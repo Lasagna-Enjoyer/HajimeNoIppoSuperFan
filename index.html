@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <title>Monthly Boxing Fan - Ippo's Highlights</title>
+    <link rel="icon" type="image/png" href="images/boxingFavicon.png" />
+  </head>
+  <body>
+    <div class="top-row center-content">
+        <img src="images/Kamogawa TV.png" class="" id="tv" />
+        <iframe width="560" height="315" class="hide" src="https://www.youtube.com/embed/ZV86u8O5sV0?enablejsapi=1" id="vid" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+
+    <div class="bottom-row" id="">
+ <div class=" botleft"> 
+      <div class="square center-content" onclick="playHayami()" id="">
+        <img src="images/VHS.png" class="clickable2"/> 
+      </div>
+      <div class=" square center-content" onclick="playSendo()" id="">
+        <img src="images/VHS.png" class="clickable2"/>
+      </div>
+    </div>
+    <div class=" mid">
+      <div class=" mini center-content" onclick="fastForward()">
+        <img src="images/fast-forward.png" class="clickable1" />
+      </div>
+      <div class=" center-content mini" onclick="pauseButton()">
+        <img src="images/pause_button.png" class="clickable1" id="pausePlay"/>
+      </div>
+      <div class=" mini">
+      </div>
+    </div>
+    <div class=" botright">
+              <div class=" square center-content" onclick="playOkita()" id="">
+                <img src="images/VHS.png" class="clickable2"/>
+              </div>
+              <div class="square center-content" onclick="playSaeki()" id="">
+                <img src="images/VHS.png" class="clickable2"/>
+              </div>
+            </div>
+<script src="https://www.youtube.com/iframe_api"></script>
+<script src="script.js"></script>
+  </body>
+</html>
