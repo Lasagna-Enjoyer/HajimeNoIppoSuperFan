@@ -1,0 +1,234 @@
+/* the 100vh and 100vw set the size of the body to fill the viewport (screen) */
+body {
+  height: 100vh;
+  width: 100vw;
+  display: block;
+  margin: 0;
+  background-color: rgb(35, 145, 93);
+}
+/* stops clicking animation for a certain image */
+#tv {
+  cursor: default;
+  pointer-events: none;
+}
+/* disables int for youtube video*/
+#vid {
+  pointer-events: none;
+  cursor: default;
+}
+#button {
+  max-width: 87%;
+  max-height: 87%;
+}
+#tapeFour {
+  max-width: 95%;
+  max-height: 95%;
+}
+/* build your layout */
+.top-row {
+  height: 60%;
+  width: 100%;
+  display: flex;
+  background-color: black;
+}
+.bottom-row {
+  height: 40%;
+  width: 100%;
+  background-color: rgb(35, 145, 93);
+  display: flex;
+  background-image: url("images/Table.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+img {
+  max-height: 100%;
+  max-width: 100%;
+}
+.botleft {
+  height: 80%;
+  width: 40%;
+  display: flex;
+}
+.botright {
+  height: 80%;
+  width: 40%;
+  display: flex;
+}
+.square {
+  height: 100%;
+  width: 50%;
+}
+.mid {
+  height: 80%;
+  width: 20%;
+  display: block;
+  background-image: url("images/VHS_Remote.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.smid {
+  height: 100%;
+  width: 100%;
+  display: block;
+}
+.mini {
+  height: 25%;
+  width: 100%;
+  display: flex;
+}
+
+/* this will make ALL <img> elements at most 100% of their PARENT! */
+img {
+  max-height: 100%;
+  max-width: 100%;
+}
+
+.hide {
+  display: none;
+}
+.show {
+  display: block;
+}
+/* this class goes on the PARENT div of the image! */
+.center-content {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+.translucent {
+  opacity: 0.5;
+}
+
+/* colors to see divs */
+.red {
+  background-color: red;
+}
+.green {
+  background-color: #85e21f;
+}
+.blue {
+  background-color: blue;
+}
+.yellow {
+  background-color: yellow;
+}
+.cyan {
+  background-color: cyan;
+}
+.black {
+  background-color: #000000;
+}
+.slate {
+  background-color: #1e171f;
+}
+.dark-grey {
+  background-color: #3a3b3c;
+}
+.light-grey {
+  background-color: #d3d3d3;
+}
+.grey {
+  background-color: grey;
+}
+.purple {
+  background-color: purple;
+}
+@media only screen and (max-width: 500px) {
+  .top-row {
+    height: 40%;
+    width: 100%;
+  }
+  .bottom-row {
+    width: 100%;
+    height: 50%;
+  }
+  .botleft {
+    display: block;
+    height: 100%;
+  }
+  .botright {
+    display: block;
+    height: 100%;
+  }
+  .square {
+    height: 25%;
+    width: 100%;
+  }
+  .mid {
+    height: 60%;
+  }
+  .hayamiRed:hover {
+    transform: scale(1.025);
+  }
+  .mashibaBlack:hover {
+    transform: scale(1.025);
+  }
+  .okitaBlue:hover {
+    transform: scale(1.025);
+  }
+  .saekiYellow {
+    transform: scale(1.025);
+  }
+}
+
+.clickable1 {
+}
+/* changes to the style when the user HOVERS */
+.clickable1:hover {
+  cursor: pointer;
+  transform: scale(1.2);
+}
+/* changes to the style when the user CLICKS */
+.clickable1:active {
+  transform: scale(0.98);
+}
+.hayamiRed {
+  transition: 0.3s;
+}
+.hayamiRed:hover {
+  cursor: pointer;
+  filter: drop-shadow(0px 0px 10px red);
+  transform: scale(1.05);
+}
+.hayamiRed:active {
+  filter: drop-shadow(0px 0px 0px red);
+  transform: scale(0.95);
+}
+.mashibaBlack {
+  transition: 0.3s;
+}
+.mashibaBlack:hover {
+  cursor: pointer;
+  filter: drop-shadow(0px 0px 10px rgb(0, 0, 0));
+  transform: scale(1.05);
+}
+.mashibaBlack:active {
+  filter: drop-shadow(0px 0px 0px rgb(0, 0, 0));
+  transform: scale(0.95);
+}
+.okitaBlue {
+  transition: 0.3s;
+}
+.okitaBlue:hover {
+  cursor: pointer;
+  filter: drop-shadow(0px 0px 10px rgb(7, 16, 94));
+  transform: scale(1.05);
+}
+.okitaBlue:active {
+  filter: drop-shadow(0px 0px 0px rgb(7, 16, 94));
+  transform: scale(0.95);
+}
+.saekiYellow {
+  transition: 0.3s;
+}
+.saekiYellow:hover {
+  cursor: pointer;
+  filter: drop-shadow(0px 0px 10px rgb(228, 213, 0));
+  transform: scale(1.025);
+}
+.saekiYellow:active {
+  filter: drop-shadow(0px 0px 0px rgb(228, 213, 0));
+  transform: scale(0.95);
+}
